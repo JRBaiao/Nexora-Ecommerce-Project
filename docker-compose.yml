@@ -122,7 +122,7 @@ services:
 
   mailpit:
     # Development SMTP catcher: nothing leaves your machine. Remove it and set SMTP_* for real e-mail.
-    image: axllent/mailpit:v1.28@sha256:c6cf0b06eb516a0b80a8a5251f945c131e6beb8396112964404f62856487f5bd
+    image: axllent/mailpit:v1.35@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721
     <<: *hardened
     user: "65534:65534"
     environment:
